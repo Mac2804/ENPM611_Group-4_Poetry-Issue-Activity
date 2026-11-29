@@ -113,9 +113,9 @@ Closed issues that have no `closed` event in the data use their last updated dat
 
 | Team member | Areas of contribution |
 |---|---|
-| [Anesu Kachambwa] | [All Milestones, Feature 2, Presentation Document, Design Phase, covered multiple components of testing] |
-| [Taylor McIntyre] | [All Milestones, Feature 3, Testing, Presentation Document, ] |
-| [Solomon Njie | All Milestones, Feature 1, Presentation Document, Testing, ReadMe] |
+| Anesu Kachambwa | All Milestones, Feature 2, Presentation Document, Design Phase, covered multiple components of testing |
+| Taylor McIntyre | All Milestones, Feature 3, Testing, Presentation Document |
+| Solomon Njie | All Milestones, Feature 1, Presentation Document, Testing, ReadMe |
 
 ## Project structure
 
