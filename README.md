@@ -113,10 +113,9 @@ Closed issues that have no `closed` event in the data use their last updated dat
 
 | Team member | Areas of contribution |
 |---|---|
-| [Name] | [e.g. Milestone 1 diagrams, Feature 1 implementation, README] |
-| [Name] | [e.g. Feature 2 implementation, code review of PRs] |
-| [Name] | [e.g. Feature 3 implementation, testing] |
-| [Name] | [e.g. README, presentation preparation] |
+| [Anesu Kachambwa] | [All Milestones, Feature 2, Presentation Document, Design Phase, covered multiple components of testing] |
+| [Taylor McIntyre] | [All Milestones, Feature 3, Testing, Presentation Document, ] |
+| [Solomon Njie | All Milestones, Feature 1, Presentation Document, Testing, ReadMe] |
 
 ## Project structure
 
