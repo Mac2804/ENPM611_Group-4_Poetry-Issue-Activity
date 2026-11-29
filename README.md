@@ -99,7 +99,7 @@ Closed issues that have no `closed` event in the data use their last updated dat
 
 * **Labels:** `kind/question` and `status/duplicate` issues are closed within hours (median under half a day), while `area/error-handling` and `area/ux` issues take a median of well over a year. `status/triage` holds the largest open backlog (244 issues).
 * **Contributors:** commenting is broad (over 5,700 people), but closing is concentrated: the top 5 maintainers closed nearly 60% of all issues.
-* **Trend:** the backlog grew every year from 2018 to a peak of 1,020 open issues at the end of 2022Q1, then fell sharply as 2022Q2 to 2022Q4 closed far more issues than were opened (2022Q4 alone closed 527). Over the last 4 quarters (2023Q4 to 2024Q4) the backlog shrank by 224, ending at 317 open issues.
+* **Trend:** the backlog grew every year from 2018 to 2021 and peaked at the end of 2022Q1. During 2022, far more issues were closed than opened (1,669 closed vs 1,125 opened), and the backlog has fallen since.
 
 ## Known limitations and assumptions
 
@@ -113,10 +113,9 @@ Closed issues that have no `closed` event in the data use their last updated dat
 
 | Team member | Areas of contribution |
 |---|---|
-| [Name] | [e.g. Milestone 1 diagrams, Feature 1 implementation, README] |
-| [Name] | [e.g. Feature 2 implementation, code review of PRs] |
-| [Name] | [e.g. Feature 3 implementation, testing] |
-| [Name] | [e.g. README, presentation preparation] |
+| Anesu Kachambwa | All Milestones, Feature 2, Presentation Document, Design Phase, covered multiple components of testing |
+| Taylor McIntyre | All Milestones, Feature 3, Testing, Presentation Document |
+| Solomon Njie | All Milestones, Feature 1, Presentation Document, Testing, ReadMe |
 
 ## Project structure
 
